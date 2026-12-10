@@ -1,0 +1,26 @@
+body.tema-fogo {
+  --cor-tema: #ef4444;
+  --cor-fundo: #fee2e2;
+}
+
+body.tema-agua {
+  --cor-tema: #3b82f6;
+  --cor-fundo: #dbeafe;
+}
+
+body.tema-terra {
+  --cor-tema: #d97706;
+  --cor-fundo: #fef3c7;
+}
+
+body.tema-planta {
+  --cor-tema: #22c55e;
+  --cor-fundo: #dcfce7;
+}
+
+.badge.fire { background-color: #dc2626; }
+.badge.water { background-color: #2563eb; }
+.badge.ground, .badge.rock { background-color: #b45309; }
+.badge.grass { background-color: #16a34a; }
+.badge.poison { background-color: #7e22ce; }
+.badge.flying { background-color: #0284c7; }

@@ -1,0 +1,79 @@
+.tcg-card {
+  background-color: #fff;
+  border: 6px solid var(--cor-tema, #94a3b8);
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.2s;
+}
+
+.tcg-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--cor-tema, #94a3b8);
+  padding-bottom: 8px;
+}
+
+.card-header h3 {
+  font-size: 1.05rem;
+}
+
+.poke-id {
+  color: #64748b;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.poke-hp {
+  color: #dc2626;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.card-img {
+  background-color: var(--cor-fundo, #f1f5f9);
+  border-radius: 10px;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.card-img img {
+  max-height: 155px;
+  max-width: 100%;
+}
+
+.card-types {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  background-color: #475569;
+}
+
+.card-info {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  justify-content: space-around;
+  font-size: 0.9rem;
+}

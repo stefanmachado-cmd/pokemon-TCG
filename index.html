@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéCards TCG - Início</title>
+  <link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo PokéCards">
+        <span>PokéCards TCG</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="ativo">Início</a></li>
+        <li><a href="pages/fogo.html">Fogo</a></li>
+        <li><a href="pages/agua.html">Água</a></li>
+        <li><a href="pages/terra.html">Terra</a></li>
+        <li><a href="pages/planta.html">Planta</a></li>
+        <li><a href="equipe.html">Equipe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Bem-vindo ao PokéCards TCG!</h1>
+      <p>
+        Explore nossa coleção digital de cartas Pokémon separadas por elemento. 
+        Escolha um tipo abaixo para carregar os cards em tempo real direto da PokéAPI:
+      </p>
+      <div class="botoes-elementos">
+        <a href="pages/fogo.html" class="btn btn-fogo">🔥 Fogo</a>
+        <a href="pages/agua.html" class="btn btn-agua">💧 Água</a>
+        <a href="pages/terra.html" class="btn btn-terra">🪨 Terra</a>
+        <a href="pages/planta.html" class="btn btn-planta">🌿 Planta</a>
+      </div>
+    </section>
+
+    <section class="sobre-projeto">
+      <h2>Sobre o Projeto e Tecnologias</h2>
+      <div class="info-grid">
+        <article class="info-box">
+          <h3>🌐 PokéAPI</h3>
+          <p>
+            Usamos a PokéAPI pública e gratuita. Ela funciona no padrão REST, devolve os dados 
+            em formato JSON, tem CORS liberado e não precisa de chave secreta para funcionar.
+          </p>
+        </article>
+        <article class="info-box">
+          <h3>💻 Tecnologias</h3>
+          <p>
+            Desenvolvido com HTML5 semântico, CSS3 (Grid e Flexbox para ficar responsivo) e 
+            JavaScript ES6+ usando <code>fetch</code>, <code>async/await</code> e <code>Promise.all</code>.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto Integrador - Curso Técnico em Desenvolvimento de Sistemas | Dados: PokéAPI</p>
+  </footer>
+</body>
+</html>
